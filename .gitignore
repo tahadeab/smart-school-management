@@ -1,0 +1,64 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.xml
+*.bak
+
+# Unignore distribution files & database backup
+!01_Application/*.exe
+!01_Application/*.dll
+!01_Application/*.pdb
+!01_Application/*.xml
+!02_DatabaseBackup/*.bak
+!SetupOutput/*.exe
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.cache
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.bak.bak
+*.bak.bak2
+*.log
+*.orig
+*~
+
+# User-specific
+*.userprefs
+
+# Local config overrides
+appsettings.Local.json
+appsettings.*.Local.json
+
+# LocalDB files
+*.mdf
+*.ldf
+
+# Backup directories
+Backup/
+Backups/
+
+# Logs
+logs/
+
+# Sensitive
+*.pfx
+*.key
+secrets.json
+.env
+.env.local
