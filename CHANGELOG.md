@@ -5,7 +5,7 @@
 الصيغة مبنية على [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)،
 والمشروع يتبع [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.0.0] - 2026-06-XX
+## [1.0.0] - 2026-06-12
 
 ### أضيف (Added)
 - نظام تسجيل دخول آمن بـ Windows Authentication
@@ -49,4 +49,3 @@
 - صلاحيات حسب الدور (Role-based)
 - Session timeout قابل للضبط
 
-[1.0.0]: #100--2026-06-xx
